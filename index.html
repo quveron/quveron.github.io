@@ -1,0 +1,291 @@
+<!doctype html><html lang="id" data-l="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Quveron: a community-built blockchain</title>
+<meta name="claude:search" content="Bilingual Indonesian and English website for Quveron (QVO), an experimental open-source blockchain prototype. Visitors switch language, browse about, technology, tokenomics, roadmap, community and documentation pages. Dark navy, mobile first.">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fff;--panel:#f2f5fc;--line:#dbe1ef;--ink:#0b1022;--mute:#4a5578;--link:#1c62d6;--navy:#070b16;--grad:linear-gradient(120deg,#0ee6dc,#2f9bff 55%,#8b5cf6);box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0);background:var(--navy)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0b1020;--panel:#121a30;--line:#27314f;--ink:#eef2ff;--mute:#a9b4d3;--link:#72b9ff}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0b1020;--panel:#121a30;--line:#27314f;--ink:#eef2ff;--mute:#a9b4d3;--link:#72b9ff}
+*{box-sizing:inherit}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,sans-serif}
+[data-l=id] [lang=en]:not(pre),[data-l=en] [lang=id]{display:none}
+header{background:var(--navy);color:#fff;display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:12px max(20px,calc(50% - 520px))}
+.logo{height:32px;margin-right:auto;display:block}header>a{margin-right:auto}button{background:none;color:#fff;border:1px solid #33405f;border-radius:8px;min-height:44px;padding:0 14px;font:600 14px Inter,sans-serif;cursor:pointer}
+nav{display:none;flex-basis:100%}nav.open{display:grid}nav a{color:#fff;text-decoration:none;padding:12px 0;border-bottom:1px solid #222c48}nav a[aria-current]{color:#0ee6dc}
+.in{max-width:1080px;margin:auto;padding:36px 20px}.page{max-width:800px}
+h1,h2,h3{font-family:Poppins,sans-serif;line-height:1.2;margin:0 0 14px}h1{font-size:2.3rem}h2{font-size:1.6rem;margin-top:14px}h3{font-size:1.15rem}p,li,dd{color:var(--mute)}a{color:var(--link)}:focus-visible{outline:3px solid #0ea5c6}
+.band.hero,.band.dark,.band.title{background:radial-gradient(circle at 85% 20%,#2b2268,transparent 55%),var(--navy);color:#fff}
+.hero p,.dark p{color:#c3cce8;font-size:1.1rem}.hero .in{display:grid;gap:24px}.art{width:100%;max-width:430px;margin:auto}
+.status{background:var(--panel);text-align:center;padding:12px 20px;font-size:.92rem;border-bottom:1px solid var(--line)}
+.soft{background:var(--panel)}.dark .in{text-align:center}.title h1{margin:0}
+.btn{display:block;text-align:center;padding:13px 24px;margin-top:10px;border:1px solid #6b7bb0;border-radius:999px;text-decoration:none;font-weight:600;color:inherit}.btn.p{background:var(--grad);border-color:transparent;color:#04101c}.page .btn{color:var(--ink)}.page .btn.p{color:#04101c}
+.g3,.g,.stats{display:grid;gap:18px}
+.path{display:block;border:1px solid var(--line);border-top:5px solid #0ec9c4;border-radius:14px;padding:22px;text-decoration:none;color:var(--ink)}.path:nth-child(2){border-top-color:#2f9bff}.path:nth-child(3){border-top-color:#8b5cf6}.path>span{color:var(--link);font-weight:600}.path:hover{background:var(--panel)}
+.stats{grid-template-columns:1fr 1fr;margin:20px 0}.stats div{color:var(--mute)}.stats b{display:block;font:700 1.7rem Poppins,sans-serif;color:var(--ink)}
+.g>div{background:var(--panel);border-radius:14px;padding:20px}
+.note{border-left:4px solid #0ec9c4;padding-left:14px}dt{font-weight:600;border-top:1px solid var(--line);padding-top:10px}dd{margin:0 0 10px}
+.split{display:flex;gap:3px;color:#04101c;font-weight:600}.split i{background:var(--grad);padding:10px;text-align:center;font-style:normal}
+.chart{display:flex;align-items:flex-end;gap:4px;height:170px}.chart i{flex:1;background:var(--grad);border-radius:4px 4px 0 0}
+pre{background:var(--panel);padding:16px;border-radius:12px;overflow-x:auto;font-size:.83rem}.doc{white-space:pre-wrap;overflow-wrap:anywhere}summary{padding:14px 0;font-weight:600;cursor:pointer;border-top:1px solid var(--line)}
+footer{background:var(--navy);color:#c3cce8;font-size:.9rem}footer .cols{display:grid;grid-template-columns:1fr 1fr;gap:20px}footer a{display:block;color:#fff;text-decoration:none;padding:6px 0}footer p{color:#8d99bd}
+@media(min-width:700px){.g3{grid-template-columns:repeat(3,1fr)}.g{grid-template-columns:1fr 1fr}.stats{grid-template-columns:repeat(4,1fr)}.btn{display:inline-block;margin-right:10px}footer .cols{grid-template-columns:repeat(3,1fr)}.hero .in{grid-template-columns:1.2fr 1fr;align-items:center;padding-block:72px}h1{font-size:3.2rem}}
+@media(min-width:980px){#menu{display:none}nav,nav.open{display:flex;flex-basis:auto;gap:22px;margin-right:12px}nav{order:-1}header>a{order:-2}nav a{border:0}}
+:root[data-theme=light] .band.hero,:root[data-theme=light] .band.title{background:radial-gradient(circle at 85% 20%,#e4dcff,transparent 55%),#eaf3ff;color:var(--ink)}
+:root[data-theme=light] .hero p{color:var(--mute)}
+
+header,footer,.band.dark{background:var(--bg);color:var(--ink)}
+header{border-bottom:1px solid var(--line);position:sticky;top:env(safe-area-inset-top,0);z-index:5}
+header button{color:var(--ink);border-color:var(--line)}nav a{color:var(--ink);border-color:var(--line)}nav a[aria-current]{color:var(--link);font-weight:600}
+footer{background:var(--panel);color:var(--mute)}footer a{color:var(--ink)}footer p{color:var(--mute)}
+.band.dark{border-top:1px solid var(--line)}.dark p{color:var(--mute)}
+:root{background:var(--bg)}
+.logo{height:36px}.logo.d{display:none}
+:root[data-theme=dark] .logo.d{display:block}:root[data-theme=dark] .logo.l{display:none}
+:root[data-theme=dark]{--bg:#0b1020}
+header>a{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font:700 19px Poppins,system-ui,sans-serif;letter-spacing:.12em}.mark{width:34px;height:38px}
+@media(max-width:380px){header>a{font-size:15px;gap:6px}header button{padding:0 10px}}
+
+header button{height:44px;min-width:44px;display:inline-flex;align-items:center;justify-content:center;gap:2px;padding:0 6px;border-radius:10px}
+header button:hover,.btn:not(.p):hover{background:var(--panel)}
+#lg span{padding:3px 7px;border-radius:6px;color:var(--mute)}
+[data-l=id] #lg .i,[data-l=en] #lg .e{background:var(--link);color:var(--bg)}
+#th svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+#menu{padding:0 12px}#menu[aria-expanded=true]{border-color:var(--link);color:var(--link)}
+.btn:not(.p){border:1.5px solid var(--link);color:var(--ink)}
+:root[data-theme=dark] .band.hero,:root[data-theme=dark] .band.title{background:radial-gradient(circle at 85% 20%,#2b2268,transparent 55%),var(--bg)}
+@media(min-width:980px){#menu{display:none}}
+@media(max-width:420px){header{padding-left:12px;padding-right:12px;gap:6px;flex-wrap:wrap}header>a{font-size:14px;gap:6px;letter-spacing:.08em}.mark{width:28px;height:31px}#lg span{padding:3px 5px}header button{min-width:42px;font-size:13px}#menu{padding:0 8px;min-width:0}}
+.btn.p{border:1.5px solid transparent;background-origin:border-box;background-repeat:no-repeat}
+
+.in{padding:32px 20px}.page{padding-top:28px;padding-bottom:40px}.title .in{padding-top:30px;padding-bottom:30px}.title h1{font-size:2.1rem}
+.page h2{margin-top:32px}
+.stats{gap:12px}.stats div{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:16px;line-height:1.4;font-size:.92rem}.stats b{font-size:1.45rem;margin-bottom:4px;background:linear-gradient(100deg,#0a9e9a,#2668d8 55%,#7444d6);-webkit-background-clip:text;background-clip:text;color:transparent}
+:root[data-theme=dark] .stats b{background-image:var(--grad)}
+.soft a{display:block;text-align:center;font-weight:600;text-decoration:none;padding:12px;border:1.5px solid var(--link);border-radius:999px;max-width:320px}
+.band.dark{border:0}.band.dark .in{margin:28px auto;width:calc(100% - 32px);max-width:1040px;border-radius:22px;padding:32px 20px;border:1px solid var(--line);background:linear-gradient(140deg,rgba(14,230,220,.12),rgba(139,92,246,.16))}
+.page dl{border:1px solid var(--line);border-radius:14px;padding:0 16px}.page dt{border:0;border-top:1px solid var(--line);padding-top:12px}.page dt:first-child{border:0}
+.page ol{list-style:none;padding:0;counter-reset:s}.page ol li{counter-increment:s;position:relative;padding:14px 16px;margin-bottom:12px;background:var(--panel);border-radius:14px;display:block;padding-left:62px}
+.page ol li::before{content:counter(s);position:absolute;left:16px;top:50%;translate:0 -50%;width:32px;height:32px;border-radius:50%;background:var(--grad);color:#04101c;font-weight:700;display:grid;place-items:center}
+details{border:1px solid var(--line);border-radius:12px;padding:0 14px;margin-bottom:10px}summary{border:0}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}
+.x{display:flex;justify-content:space-between;font-size:.85rem;color:var(--mute);margin-top:6px}
+.path h3{margin-bottom:4px}.path p{margin:0 0 10px}
+.stats b{font-size:1.25rem;white-space:nowrap}.stats div{padding:14px 12px}pre{white-space:pre;overflow-wrap:normal;font-size:.74rem}pre.doc{white-space:pre-wrap;overflow-wrap:anywhere}
+.soft .in>a{margin:0 auto}
+</style></head><body><header><a href="#home"><svg class="mark" viewBox="165 125 675 750" aria-hidden="true"><defs><linearGradient id="qg" x1="220" y1="180" x2="820" y2="850" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#00F5D4"/><stop offset="0.5" stop-color="#2E9BFF"/><stop offset="1" stop-color="#A24BFF"/></linearGradient></defs><path d="M500 180 L777 340 V660 L500 820 L223 660 V340 Z" fill="none" stroke="url(#qg)" stroke-width="92" stroke-linejoin="round"/><path d="M384 376 L432 376 L500 520 L568 376 L616 376 L616 404 L522 608 L478 608 L384 404 Z" fill="url(#qg)" stroke="url(#qg)" stroke-width="30" stroke-linejoin="round"/><path d="M668 669 L742 745" stroke="var(--bg)" stroke-width="160" stroke-linecap="round"/><path d="M668 669 L742 745" stroke="var(--ink)" stroke-width="88" stroke-linecap="round"/></svg><b>QUVERON</b></a><button id="lg" aria-label="Ganti bahasa / Switch language"><span class="i">ID</span><span class="e">EN</span></button><button id="th"></button><button id="menu" aria-expanded="false">Menu</button><nav><a href="#home"><span lang="id">Beranda</span><span lang="en">Home</span></a><a href="#about"><span lang="id">Tentang</span><span lang="en">About</span></a><a href="#technology"><span lang="id">Teknologi</span><span lang="en">Technology</span></a><a href="#tokenomics">Tokenomics</a><a href="#roadmap">Roadmap</a><a href="#community"><span lang="id">Komunitas</span><span lang="en">Community</span></a><a href="#docs"><span lang="id">Dokumen</span><span lang="en">Docs</span></a></nav></header><main><section data-p="home" hidden><div class="band hero"><div class="in"><div><h1><span lang="id">Blockchain yang dibangun bersama</span><span lang="en">A blockchain built together</span></h1><p><span lang="id">Quveron adalah proyek open-source untuk koin yang adil: tanpa premine, tanpa penjualan token.</span><span lang="en">Quveron is an open-source project for a fair coin: no premine, no token sale.</span></p><a class="btn p" href="#start"><span lang="id">Mulai di sini</span><span lang="en">Start here</span></a><a class="btn " href="https://github.com/quveron/quveron-core" target="_blank" rel="noopener">GitHub</a></div><svg class="art" viewBox="0 0 400 300" aria-hidden="true"><path d="M70 200L200 130L330 70" stroke="#6b7bb0" stroke-width="3" stroke-dasharray="7 8" fill="none"/><path d="M18 165l52-30 52 30-52 30z" fill="#5ff5ee"/><path d="M18 165l52 30v60l-52-30z" fill="#0bb8b4"/><path d="M70 195l52-30v60l-52 30z" fill="#078d98"/><path d="M148 105l52-30 52 30-52 30z" fill="#7cc4ff"/><path d="M148 105l52 30v60l-52-30z" fill="#2f86e6"/><path d="M200 135l52-30v60l-52 30z" fill="#1f63c0"/><path d="M278 45l52-30 52 30-52 30z" fill="#b79bff"/><path d="M278 45l52 30v60l-52-30z" fill="#8257e5"/><path d="M330 75l52-30v60l-52 30z" fill="#633cc0"/></svg></div></div><div class="status"><span lang="id">Tahap prototipe: belum ada jaringan publik atau koin, belum diaudit, tidak ada yang dijual.</span><span lang="en">Prototype stage: no public network or coin yet, unaudited, nothing for sale.</span></div><div class="in" id="start"><h2><span lang="id">Kamu ingin apa?</span><span lang="en">What brings you here?</span></h2><div class="g3"><a class="path" href="#about"><h3><span lang="id">Memahami</span><span lang="en">Understand</span></h3><p><span lang="id">Kenali visi dan prinsip Quveron.</span><span lang="en">Learn the vision and principles.</span></p><span><span lang="id">Baca tentang kami</span><span lang="en">Read about us</span></span></a><a class="path" href="#docs"><h3><span lang="id">Membangun</span><span lang="en">Build</span></h3><p><span lang="id">Jalankan prototipe dan kirim perubahan pertamamu.</span><span lang="en">Run the prototype and send your first change.</span></p><span><span lang="id">Buka dokumentasi</span><span lang="en">Open the docs</span></span></a><a class="path" href="#community"><h3><span lang="id">Bergabung</span><span lang="en">Join</span></h3><p><span lang="id">Uji, beri saran, dan ikut berdiskusi.</span><span lang="en">Test, suggest ideas and join the discussion.</span></p><span><span lang="id">Temui komunitas</span><span lang="en">Meet the community</span></span></a></div></div><div class="band soft"><div class="in"><h2><span lang="id">Dirancang untuk adil</span><span lang="en">Designed to be fair</span></h2><div class="stats"><div><b>21 <span lang="id">juta</span><span lang="en">million</span></b><span lang="id">pasokan maksimum QVO</span><span lang="en">maximum QVO supply</span></div><div><b>60 <span lang="id">detik</span><span lang="en">seconds</span></b><span lang="id">target waktu blok</span><span lang="en">target block time</span></div><div><b>0%</b>premine</div><div><b>80 / 20</b>mining / plugin</div></div><a href="#tokenomics"><span lang="id">Lihat tokenomics</span><span lang="en">See the tokenomics</span></a></div></div><div class="band dark"><div class="in"><h2><span lang="id">Jadilah kontributor awal</span><span lang="en">Be an early contributor</span></h2><p><span lang="id">Proyek ini masih muda. Perbaikan kecil pun berarti.</span><span lang="en">The project is young. Even small fixes matter.</span></p><a class="btn p" href="https://discord.gg/gAAQHZX4J" target="_blank" rel="noopener"><span lang="id">Gabung Discord</span><span lang="en">Join Discord</span></a><a class="btn " href="https://x.com/quveroncore" target="_blank" rel="noopener"><span lang="id">Ikuti di X</span><span lang="en">Follow on X</span></a></div></div></section><section data-p="about" hidden><div class="band title"><div class="in"><h1><span lang="id">Tentang</span><span lang="en">About</span></h1></div></div><div class="in page"><p><span lang="id">Visi: blockchain terbuka yang koinnya tersebar lewat kerja terbuka, yaitu mengamankan jaringan atau membangun plugin pilihan komunitas.</span><span lang="en">Vision: an open blockchain whose coins are distributed through open work, by securing the network or building plugins the community selects.</span></p><h2><span lang="id">Prinsip</span><span lang="en">Principles</span></h2><div class="g"><div><h3><span lang="id">Penerbitan adil</span><span lang="en">Fair issuance</span></h3><p><span lang="id">Tanpa premine, presale, atau kunci cetak istimewa.</span><span lang="en">No premine, presale or privileged minting key.</span></p></div><div><h3><span lang="id">Partisipasi terbuka</span><span lang="en">Open participation</span></h3><p><span lang="id">Siapa pun boleh menjalankan node dan menambang.</span><span lang="en">Anyone may run a node and mine.</span></p></div><div><h3><span lang="id">Transparan</span><span lang="en">Transparent</span></h3><p><span lang="id">Kode sumber terbuka untuk diperiksa.</span><span lang="en">Source code is open to inspection.</span></p></div><div><h3><span lang="id">Harga dari pasar</span><span lang="en">Market pricing</span></h3><p><span lang="id">Tidak ada jaminan nilai atau imbal hasil. Bukan pengganti alat pembayaran yang sah.</span><span lang="en">No guarantee of value or return. Not designed to replace legal tender.</span></p></div></div><h2><span lang="id">Tujuan ekosistem</span><span lang="en">Ecosystem goals</span></h2><p><span lang="id">SDK, API, sandbox, dan katalog plugin agar pengembang bisa membangun di atas Quveron.</span><span lang="en">An SDK, API, sandbox and plugin catalogue so developers can build on Quveron.</span></p></div></section><section data-p="technology" hidden><div class="band title"><div class="in"><h1><span lang="id">Teknologi</span><span lang="en">Technology</span></h1></div></div><div class="in page"><div class="g"><div><h3>Proof of Work</h3><p><span lang="id">scrypt yang membutuhkan memori (1 MiB per hash), target blok 60 detik, kesulitan menyesuaikan otomatis.</span><span lang="en">Memory-hard scrypt (1 MiB per hash), 60-second block target, automatic difficulty adjustment.</span></p></div><div><h3>Node</h3><p><span lang="id">Menambang, menyebarkan, dan menyinkronkan blok; rantai valid dengan kerja terbanyak menang. Saat ini hanya untuk jaringan tepercaya.</span><span lang="en">Mines, relays and syncs blocks; the valid chain with the most work wins. Trusted networks only for now.</span></p></div><div><h3>Wallet</h3><p><span lang="id">Tanda tangan ML-DSA-65, alamat berawalan qvo dengan checksum, pemulihan 24 kata, kunci rahasia terenkripsi. Pustaka tanda tangannya untuk pembelajaran.</span><span lang="en">ML-DSA-65 signatures, qvo addresses with checksum, 24-word recovery, encrypted secret key. The signature library is for learning.</span></p></div></div><h2><span lang="id">Arsitektur</span><span lang="en">Architecture</span></h2><dl><dt><span lang="id">Konsensus</span><span lang="en">Consensus</span></dt><dd>Proof of Work <span lang="id">(prototipe)</span><span lang="en">(prototype)</span></dd><dt><span lang="id">Eksekusi</span><span lang="en">Execution</span></dt><dd>Smart contract <span lang="id">(direncanakan)</span><span lang="en">(planned)</span></dd><dt>Exchange</dt><dd>DEX <span lang="id">(tahap lanjut)</span><span lang="en">(later phase)</span></dd><dt><span lang="id">Ekosistem</span><span lang="en">Ecosystem</span></dt><dd>SDK, API, sandbox, plugin <span lang="id">(direncanakan)</span><span lang="en">(planned)</span></dd></dl></div></section><section data-p="tokenomics" hidden><div class="band title"><div class="in"><h1>Tokenomics</h1></div></div><div class="in page"><p><span lang="id">Pasokan maksimum 21.000.000 QVO.</span><span lang="en">Maximum supply 21,000,000 QVO.</span></p><div class="split"><i style="flex:4">80%</i><i style="flex:1">20%</i></div><dl><dt>Mining</dt><dd>16,800,000 QVO</dd><dt><span lang="id">Hadiah plugin</span><span lang="en">Plugin rewards</span></dt><dd>4,200,000 QVO</dd><dt><span lang="id">Biaya transfer</span><span lang="en">Transfer fee</span></dt><dd>± 0.0001 QVO</dd></dl><h2><span lang="id">Emisi mining 50 tahun</span><span lang="en">50-year mining issuance</span></h2><p><span lang="id">Turun sekitar 5,07% tiap lima tahun: dari 420.000 per tahun (tahun 1–5) ke 262.868 (tahun 46–50).</span><span lang="en">Falls about 5.07% every five years: from 420,000 a year (years 1–5) to 262,868 (years 46–50).</span></p><div class="chart"><i style="height:100%"></i><i style="height:94.9%"></i><i style="height:90.1%"></i><i style="height:85.5%"></i><i style="height:81.2%"></i><i style="height:77.1%"></i><i style="height:73.2%"></i><i style="height:69.5%"></i><i style="height:65.9%"></i><i style="height:62.6%"></i></div><div class="x"><span><span lang="id">Tahun 1–5</span><span lang="en">Years 1–5</span></span><span><span lang="id">Tahun 46–50</span><span lang="en">Years 46–50</span></span></div><h2><span lang="id">Hadiah plugin</span><span lang="en">Plugin rewards</span></h2><p><span lang="id">84.000 QVO per tahun untuk 100 pemenang, masing-masing 840 QVO. Plugin wajib lolos tinjauan keamanan dan punya pengguna nyata. Hadiah tak terpakai tetap terkunci.</span><span lang="en">84,000 QVO a year for 100 winners, 840 QVO each. Plugins must pass a security review and have real users. Unused rewards stay locked.</span></p><p class="note"><span lang="id">Draft, bisa berubah. Koin bisa saja tidak bernilai atau tidak likuid.</span><span lang="en">A draft that may change. The coin may have no value or liquidity.</span></p></div></section><section data-p="roadmap" hidden><div class="band title"><div class="in"><h1>Roadmap</h1></div></div><div class="in page"><ol><li><span lang="id">Prototipe 2–3 node: mining dan transfer</span><span lang="en">2–3 node prototype: mining and transfers</span></li><li><span lang="id">Aturan penerbitan dan wallet</span><span lang="en">Issuance rules and wallet</span></li><li><span lang="id">Testnet publik dan bahan pengembang</span><span lang="en">Public testnet and developer resources</span></li><li><span lang="id">Pengujian tanda tangan post-quantum, voting, plugin, dan DEX</span><span lang="en">Testing post-quantum signatures, voting, plugins and DEX</span></li><li><span lang="id">Audit, tinjauan hukum, dan mainnet</span><span lang="en">Audit, legal review and mainnet</span></li><li><span lang="id">Pertumbuhan ekosistem plugin</span><span lang="en">Plugin ecosystem growth</span></li></ol></div></section><section data-p="community" hidden><div class="band title"><div class="in"><h1><span lang="id">Komunitas</span><span lang="en">Community</span></h1></div></div><div class="in page"><p><span lang="id">Pengguna, penguji, penulis, dan pengembang sama-sama dibutuhkan. Jangan pernah membagikan frasa pemulihanmu.</span><span lang="en">Users, testers, writers and developers are all welcome. Never share your recovery phrase.</span></p><div class="g3"><a class="path" href="https://github.com/quveron/quveron-core" target="_blank" rel="noopener"><h3>GitHub</h3><p><span lang="id">Kode, issue, dan pull request.</span><span lang="en">Code, issues and pull requests.</span></p><span><span lang="id">Buka GitHub</span><span lang="en">Open GitHub</span></span></a><a class="path" href="https://discord.gg/gAAQHZX4J" target="_blank" rel="noopener"><h3>Discord</h3><p><span lang="id">Tanya jawab dan diskusi ide.</span><span lang="en">Questions and ideas.</span></p><span><span lang="id">Buka Discord</span><span lang="en">Open Discord</span></span></a><a class="path" href="https://x.com/quveroncore" target="_blank" rel="noopener"><h3>X</h3><p><span lang="id">Kabar terbaru proyek.</span><span lang="en">Project updates.</span></p><span><span lang="id">Buka X</span><span lang="en">Open X</span></span></a></div></div></section><section data-p="docs" hidden><div class="band title"><div class="in"><h1><span lang="id">Dokumentasi</span><span lang="en">Documentation</span></h1></div></div><div class="in page"><p><span lang="id">Jalankan prototipe (Python 3.12+, koin uji saja). Dokumen asli di bawah berbahasa Inggris.</span><span lang="en">Run the prototype (Python 3.12+, test coins only).</span></p><pre>git clone https://github.com/quveron/quveron-core.git
+cd quveron-core
+python -m pip install -r requirements.txt
+python cli.py wallet
+python cli.py mine 2
+python tests.py</pre><details><summary>README</summary><pre class="doc" lang="en"># Quveron (QVO)
+Experimental open-source blockchain. **Design stage: no network or coin exists yet.**
+
+## Goals
+- Max supply: 21,000,000 QVO (80% mining, 20% plugin rewards) over 50 years
+- No premine, no token sale
+- CPU-friendly proof of work, 60-second blocks
+- Low fees and community plugins
+- Post-quantum signatures (ML-DSA), planned
+
+## Status
+- [ ] Mini blockchain prototype
+- [ ] Two-node test
+- [ ] Public testnet
+
+## Disclaimer
+This is not an offer to sell anything, nor financial or legal advice.
+
+## Run the prototype (learning code, test coins only)
+
+    python -m pip install -r requirements.txt
+    python cli.py wallet                        # create or restore a wallet
+    python cli.py friend                        # create a test recipient
+    python cli.py mine 2
+    python cli.py balance
+    python cli.py send &lt;friend_address&gt; 0.5
+    python cli.py mine                          # confirm the transaction
+    python cli.py balance &lt;friend_address&gt;
+    python tests.py                             # run the automated tests
+
+Older step-by-step examples are in `prototypes/`.
+</pre></details><details><summary>Whitepaper 0.1</summary><pre class="doc" lang="en"># Quveron: A Community-Built Blockchain
+
+Whitepaper · Version 0.1 (design draft) · December 2026 · Proposed ticker: QVO
+
+**Status:** this document describes a proposed design. No network or coin exists yet, and nothing has been audited.
+
+## Abstract
+
+Quveron is a proposed open blockchain with a maximum supply of 21,000,000 coins, low transaction fees, mining suited to ordinary computers, and a plugin ecosystem built by its community. There is no premine and no coin sale.
+
+## 1. Motivation
+
+Many projects allocate large shares to founders and early backers before ordinary users can take part, and mining often requires costly specialised hardware. Quveron aims to distribute coins through open work: securing the network or building plugins that the community selects.
+
+## 2. Design Principles
+
+- **Fair issuance.** No premine, presale or privileged minting key.
+- **Open participation.** Anyone may run a node and mine.
+- **Transparency.** Source code is open to inspection.
+- **Market pricing.** No guarantee of value or return.
+- **Scope.** The coin is not designed to replace legal tender.
+
+## 3. Architecture
+
+| Layer | Function |
+| --- | --- |
+| Consensus | Proof of work, automatic difficulty adjustment, 60-second target block time |
+| Execution | Smart contracts for applications and plugins |
+| Exchange | Protocol-level DEX (later phase) |
+| Ecosystem | SDK, API, sandbox and plugin catalogue |
+
+Proof of stake is a research topic. If adopted, its rewards will come from transaction fees only.
+
+## 4. Network and Addresses
+
+Nodes run on geographically distributed computers, with entry nodes that help new peers find the network. Solo miners run full nodes, and the official wallet is designed to mine and run a node together. Wallet addresses begin with `qvo`, are derived from a hash of the public key, and include a checksum.
+
+## 5. Coin Economics
+
+| Allocation | Coins | Share |
+| --- | --- | --- |
+| Mining | 16,800,000 | 80% |
+| Plugin rewards | 4,200,000 | 20% |
+| Maximum supply | 21,000,000 | 100% |
+
+Annual mining issuance in five-year period k is:
+
+```latex
+E_k = 420000 \times q^{\,k-1}, \quad q \approx 0.94927, \quad k = 1, \dots, 10
+```
+
+Issuance falls by about 5.07% every five years and ends after year 50.
+
+| Years | Coins per year | Coins per block | Cumulative |
+| --- | --- | --- | --- |
+| 1–5 | 420,000 | 0.7985 | 2,100,000 |
+| 6–10 | 398,691 | 0.7580 | 4,093,457 |
+| 11–15 | 378,464 | 0.7196 | 5,985,777 |
+| 16–20 | 359,263 | 0.6831 | 7,782,091 |
+| 21–25 | 341,036 | 0.6484 | 9,487,270 |
+| 26–30 | 323,733 | 0.6155 | 11,105,937 |
+| 31–35 | 307,309 | 0.5843 | 12,642,482 |
+| 36–40 | 291,718 | 0.5546 | 14,101,071 |
+| 41–45 | 276,918 | 0.5265 | 15,485,659 |
+| 46–50 | 262,868 | 0.4998 | 16,800,000 |
+
+## 6. Transaction Fees
+
+The proposed minimum fee for a simple transfer is about 0.0001 QVO. Smart contracts pay according to computational load. Fees rise under congestion and go to those who secure the network.
+
+## 7. Plugin Rewards
+
+Each year 84,000 coins are available to 100 winners, 840 coins each, for 50 years (5,000 winning slots). Plugins must pass a security review and have real users. Self-voting and vote buying are prohibited. Unused rewards remain locked, so circulating supply may stay below 21 million.
+
+## 8. Governance
+
+One person, one vote. KYC is required only for voting. A person may hold many wallets but register only one, holding at least 2 coins.
+
+- The KYC provider must prevent duplicate registration.
+- Changing the registered wallet requires renewed KYC and a waiting period.
+- Personal data is never stored on the blockchain.
+
+Proposed: the supply cap and issuance schedule cannot be changed by vote.
+
+## 9. Exchange and Liquidity
+
+Anyone may add or withdraw liquidity. The first version uses an automated market maker. The first provider sets the initial ratio, and trading moves the price afterwards. Assets from other networks require a bridge, which carries high risk and will be built last.
+
+## 10. Security
+
+Post-quantum ML-DSA signatures (NIST FIPS 204) are planned and must be tested before mainnet. They improve resistance to quantum attacks but are not an absolute guarantee. Initial review will use AI assistance, analysis tools, fuzzing, a public testnet and community review. An audit by human experts is recommended before the coin carries real value.
+
+## 11. Roadmap
+
+| Phase | Deliverable |
+| --- | --- |
+| 1 | Two to three node prototype: mining and transfers |
+| 2 | Issuance rules and wallet |
+| 3 | Public testnet and developer resources |
+| 4 | Testing of post-quantum signatures, voting, plugins and DEX |
+| 5 | Audit, legal review and mainnet |
+| 6 | Plugin ecosystem growth |
+
+## 12. Funding
+
+Audit, KYC and legal costs are intended to be met by community-managed donations, once the required permits are obtained. Donations carry no coins or voting rights.
+
+## 13. Risks
+
+- A small network is vulnerable to 51% attacks.
+- Flaws in core code, smart contracts or bridges can cause loss of assets.
+- The coin may have no liquidity or value.
+- After year 50, miners depend on transaction fees alone.
+- Regulatory changes may restrict use or operation.
+
+## Disclaimer
+
+This document is technical information. It is not an offer to sell, nor financial or legal advice. The design may change.
+</pre></details><details><summary>Contributing</summary><pre class="doc" lang="en"># Contributing to Quveron
+
+Thank you for your interest. Quveron is at an early prototype stage: test coins only, not production ready.
+
+## Set up
+
+You need Python 3.12 or newer and Git.
+
+```
+git clone https://github.com/quveron/quveron-core.git
+cd quveron-core
+python -m pip install -r requirements.txt
+```
+
+## Run the tests
+
+```
+python tests.py
+```
+
+All tests must pass before you submit a change.
+
+## Submit a change
+
+1. Fork the repository on GitHub and clone your fork.
+2. Create a branch: `git checkout -b my-change`
+3. Make your change and add tests for new behaviour.
+4. Run `python tests.py`.
+5. Commit: `git commit -m &quot;Describe your change&quot;`
+6. Push: `git push origin my-change`
+7. Open a Pull Request and explain what changed and why.
+
+Keep each Pull Request small. Write code, comments and messages in English.
+
+Changes to consensus rules (supply, issuance, validation) should be discussed in an Issue first.
+
+## Never commit secrets
+
+Do not commit wallet files, private keys, recovery phrases or passwords.
+
+## Security issues
+
+Please do not report vulnerabilities in a public Issue. Use &quot;Report a vulnerability&quot; in the Security tab.
+
+## License
+
+By contributing, you agree that your work is released under the MIT License.</pre></details><a class="btn " href="https://github.com/quveron/quveron-core" target="_blank" rel="noopener"><span lang="id">Buka repositori</span><span lang="en">Open repository</span></a></div></section></main>
+<footer><div class="in"><div class="cols"><div><h3><span lang="id">Pelajari</span><span lang="en">Learn</span></h3><a href="#about"><span lang="id">Tentang</span><span lang="en">About</span></a><a href="#technology"><span lang="id">Teknologi</span><span lang="en">Technology</span></a><a href="#tokenomics">Tokenomics</a></div><div><h3><span lang="id">Bangun</span><span lang="en">Build</span></h3><a href="#docs"><span lang="id">Dokumen</span><span lang="en">Docs</span></a><a href="#roadmap">Roadmap</a><a href="https://github.com/quveron/quveron-core">GitHub</a></div><div><h3><span lang="id">Komunitas</span><span lang="en">Community</span></h3><a href="https://discord.gg/gAAQHZX4J">Discord</a><a href="https://x.com/quveroncore">X</a></div></div><p class="copy">© Quveron Project 2026 Released under the <a href="https://opensource.org/licenses/mit-license.php" target="_blank" rel="noopener">MIT license</a></p></div></footer>
+<script>
+const $=s=>document.querySelector(s),R=document.documentElement,S=[...document.querySelectorAll('[data-p]')],n=$('nav');
+function lang(l){R.lang=R.dataset.l=l;try{localStorage.l=l}catch(e){}}
+let l=navigator.language.startsWith('id')?'id':'en';try{l=localStorage.l||l}catch(e){}lang(l);
+$('#lg').onclick=()=>lang(R.dataset.l=='id'?'en':'id');
+$('#menu').onclick=e=>e.currentTarget.setAttribute('aria-expanded',n.classList.toggle('open'));
+function go(){const h=location.hash.slice(1);if(h=='start'&&!S[0].hidden){$('#start').scrollIntoView();return}const k=S.some(s=>s.dataset.p==h)?h:'home';S.forEach(s=>s.hidden=s.dataset.p!=k);n.querySelectorAll('a').forEach(a=>a.hash=='#'+k?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));n.classList.remove('open');$('#menu').setAttribute('aria-expanded',false);scrollTo(0,0)}
+onhashchange=go;go();
+const dm=matchMedia('(prefers-color-scheme: dark)');
+function saved(){try{return localStorage.t}catch(e){}}
+function icon(){const d=(R.dataset.theme||(dm.matches?'dark':'light'))=='dark',b=$('#th');b.innerHTML=d?'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg>':'<svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 019.5 4 8 8 0 1020 14.5z"/></svg>';b.setAttribute('aria-label',d?'Mode terang / Light mode':'Mode gelap / Dark mode')}
+new MutationObserver(icon).observe(R,{attributes:true,attributeFilter:['data-theme']});
+dm.addEventListener('change',()=>{if(!saved())R.dataset.theme=dm.matches?'dark':'light'});
+R.dataset.theme=saved()||R.dataset.theme||(dm.matches?'dark':'light');icon();
+$('#th').onclick=()=>{const v=R.dataset.theme=='dark'?'light':'dark';R.dataset.theme=v;try{localStorage.t=v}catch(e){}};
+</script><style>footer .copy{border-top:1px solid var(--line);padding-top:14px;margin-bottom:0;text-align:center}footer .copy a{display:inline;padding:0;color:var(--link);text-decoration:underline}</style></body></html>
